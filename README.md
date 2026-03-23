@@ -29,4 +29,4 @@ This project focuses on analyzing Quality of Service (QoS) mechanisms in IEEE 80
 The experiments demonstrate how traffic prioritization affects network performance under different load conditions.
 
 ## Report
-See full analysis in `QoS_Project.pdf`. Additional result visualizations and experiment outputs can be found in the 'QoS images.zip'.
+See full analysis in `QoS_Project.pdf`. Additional result visualizations and experiment outputs can be found in the `QoS images.zip`.
